@@ -247,3 +247,98 @@ header .links i {
   width: 0; /* Começa com largura 0 */
   transition: width 1.5s ease-in-out; /* Define a animação da largura */
 }
+
+/* ----- RESPONSIVIDADE ----- */
+@media (max-width: 900px) {
+  .content-wrapper {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .career-map {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .sidebar {
+    padding-left: 0;
+    border-left: none;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin: 0 auto;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+  }
+
+  header img {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  header .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 15px;
+  }
+
+  header .links a {
+    margin-right: 0;
+  }
+
+  .about-section,
+  .content-wrapper {
+    padding: 20px;
+  }
+
+  .timeline-item {
+    padding-left: 25px;
+  }
+
+  .timeline-item::before {
+    left: -8px;
+    width: 14px;
+    height: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  header .info h1 {
+    font-size: 26px;
+  }
+
+  header .info p {
+    font-size: 14px;
+  }
+
+  .about-section h2,
+  .section-title {
+    font-size: 18px;
+  }
+
+  .about-section p,
+  .timeline-item p {
+    font-size: 14px;
+  }
+
+  .download-btn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .skills-list li {
+    font-size: 13px;
+  }
+}
